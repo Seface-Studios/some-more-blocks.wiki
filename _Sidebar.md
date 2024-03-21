@@ -1,6 +1,8 @@
 ## More Blocks Mod
 
 **More Categories**
+
+Block count does not include slabs, stairs and walls variations.
   * [More Building Blocks](More-Building-Blocks)
     * [Mosaics](Mosaics) ⁺¹⁰
     * [Bricks](Bricks) ⁺⁸⁹
