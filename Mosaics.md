@@ -60,7 +60,45 @@ The Mosaic Planks can be broken with any <a target="__blank" href="https://minec
 Flammable and Catches fire from lava do not apply to **Crimson** and **Warped** variations.
 
 #### Crafting
-<table>
+<table align="left">
+  <tbody>
+    <tr>
+      <td><img width="24" heigth="24" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
+      <td><img width="32" heigth="32" src="https://minecraft-api.vercel.app/images/blocks/acacia_slab.png" /></td>
+      <td><img width="24" heigth="24" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
+    </tr>
+    <tr>
+      <td><img width="24" heigth="24" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
+      <td><img width="32" heigth="32" src="https://minecraft-api.vercel.app/images/blocks/acacia_slab.png" /></td>
+      <td><img width="24" heigth="24" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
+    </tr>
+    <tr>
+      <td><img width="24" heigth="24" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
+      <td><img width="32" heigth="32" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
+      <td><img width="24" heigth="24" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
+    </tr>
+  </tbody>
+</table>
+<table align="center">
+  <tbody>
+    <tr>
+      <td><img width="24" heigth="24" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
+      <td><img width="32" heigth="32" src="https://minecraft-api.vercel.app/images/blocks/acacia_slab.png" /></td>
+      <td><img width="24" heigth="24" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
+    </tr>
+    <tr>
+      <td><img width="24" heigth="24" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
+      <td><img width="32" heigth="32" src="https://minecraft-api.vercel.app/images/blocks/acacia_slab.png" /></td>
+      <td><img width="24" heigth="24" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
+    </tr>
+    <tr>
+      <td><img width="24" heigth="24" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
+      <td><img width="32" heigth="32" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
+      <td><img width="24" heigth="24" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
+    </tr>
+  </tbody>
+</table>
+<table align="right">
   <tbody>
     <tr>
       <td><img width="24" heigth="24" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
