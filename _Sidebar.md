@@ -29,4 +29,3 @@
   <p>More Blocks is a vanilla-like project which will add blocks that should exist and that the community has been asking for years to be added to the base game.</p>
 </div>
 <br />
-<br />
