@@ -2,7 +2,7 @@
 
 **More Categories**
 
-Block count does not include slabs, stairs and walls variations.
+`Block count does not include slabs, stairs and walls variations.`
   * [More Building Blocks](More-Building-Blocks)
     * [Mosaics](Mosaics) ⁺¹⁰
     * [Bricks](Bricks) ⁺⁸⁹
@@ -15,8 +15,6 @@ Block count does not include slabs, stairs and walls variations.
     * [Terracotta Variations](Terracotta-Variations) ⁺³⁴
     * [Concrete Variations](Concrete-Variations) ⁺³²
   * [More Natural Blocks](More-Natural-Blocks) ⁺¹⁶
-
-`Block count does not include slabs, stairs and walls variations.`
 
 **Contribution**
   * [Adding new blocks](Adding-new-blocks)
