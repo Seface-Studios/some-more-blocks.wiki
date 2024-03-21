@@ -40,7 +40,7 @@
           <tbody>
             <tr>
               <td>Stackable‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎ㅤㅤㅤㅤㅤㅤㅤㅤ</td>
-              <td>‎‎Yes (64)</td>
+              <td>‎‎Yes, 64</td>
             </tr>
             <tr>
               <td>Tool</td>
@@ -64,7 +64,7 @@
             </tr>
             <tr>
               <td>Flammable</td>
-              <td>‎‎Yes (5)</td>
+              <td>‎‎Yes, 5</td>
             </tr>
             <tr>
               <td>‎‎Catches fire from lava</td>
