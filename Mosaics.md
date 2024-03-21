@@ -52,8 +52,6 @@
     </tr>
 </table>
 
-### Mosaics
-
 With the arrival of the <a href="https://minecraft.wiki/w/Bamboo_Mosaic">Bamboo Mosaic</a> in update 1.20, new variations of our beloved old planks have been developed.
 Now with the planks slabs you can combine 2 of them to create the Mosaic variation.
 
