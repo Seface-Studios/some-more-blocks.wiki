@@ -22,27 +22,27 @@
               <td>‎‎Axe</td>
             </tr>
             <tr>
-              <td><a target="__blank" href="https://minecraft.wiki/w/Explosion#Blast_resistance">Blast resistance</a></td>
+              <td>Blast resistance</td>
               <td>‎‎3</td>
             </tr>
             <tr>
-              <td><a target="__blank" href="https://minecraft.wiki/w/Breaking#Blocks_by_hardness">Hardness</a></td>
+              <td>Hardness</td>
               <td>‎‎2</td>
             </tr>
             <tr>
-              <td><a target="__blank" href="https://minecraft.wiki/w/Explosion#Blast_resistance">Luminous</a></td>
+              <td>Luminous</td>
               <td>‎‎No</td>
             </tr>
             <tr>
-              <td><a target="__blank" href="https://minecraft.wiki/w/Explosion#Blast_resistance">Transparent</a></td>
+              <td>Transparent</td>
               <td>‎‎No</td>
             </tr>
             <tr>
-              <td><a target="__blank" href="https://minecraft.wiki/w/Explosion#Blast_resistance">Flammable</a></td>
+              <td>Flammable</td>
               <td>‎‎Yes (5)</td>
             </tr>
             <tr>
-              <td>‎‎Catches fire from <a target="__blank" href="https://minecraft.wiki/w/Lava">lava</a></td>
+              <td>‎‎Catches fire from lava</td>
               <td>Yes</td>
             </tr>
           </tbody>
@@ -59,4 +59,4 @@ Now with the planks slabs you can combine 2 of them to create the Mosaic variati
 
 The Mosaic Planks can be broken with any <a target="__blank" href="https://minecraft.wiki/w/Tool">tool</a>, but an <a target="__blank" href="https://minecraft.wiki/w/Tool">axe</a> is the quickest.
 
-Flammable and Catches fire from lava do not apply to Crimson and Warped variations.
+Flammable and Catches fire from lava do not apply to **Crimson** and **Warped** variations.
