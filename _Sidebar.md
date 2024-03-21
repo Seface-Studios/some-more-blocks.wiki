@@ -26,7 +26,7 @@
   <!-- <img align="right" height="48" width="48" src="https://raw.githubusercontent.com/Seface-Blocks/more-blocks-mod/main/.github/assets/icon_64.gif" title="More Blocks Icon"> -->
   <img align="right" height="48" width="48" src="https://media.discordapp.net/attachments/1214009345419776050/1214985059153608756/Thumb_Mine_2024.gif?ex=65fb1a03&is=65e8a503&hm=77fc44086e8207785832a0802d2fe81d3ee1e05edb6f5c1c8fb3e3d78ae55586&" title="More Blocks Icon">
   
-  <p>Mussum Ipsum, cacilds vidis litro abertis. Suco de cevadiss deixa as pessoas mais interessantis. Casamentiss faiz malandris se pirulitá.</p>
+  <p>More Blocks is a vanilla-like project which will add blocks that should exist and that the community has been asking for years to be added to the base game.</p>
 </div>
 <br />
 <br />
