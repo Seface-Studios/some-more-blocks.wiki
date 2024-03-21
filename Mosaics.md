@@ -87,5 +87,5 @@ Flammable and Catches fire from lava do not apply to **Crimson** and **Warped** 
 #### Crafting
 You can use the new Mosaic blocks to craft Slabs and Stairs with the same generic craft shapes.
 
-<img align="left" src="https://cdn.discordapp.com/attachments/1220457040770498591/1220457202205065336/1.png?ex=660f0258&is=65fc8d58&hm=7d206ff136319b555b951f15cfb2bb5f1d5cfd9e1c7ad3bd48da01b7684753ab&" />
-<img align="center" src="https://cdn.discordapp.com/attachments/1220457040770498591/1220457433017614416/2.png?ex=660f028f&is=65fc8d8f&hm=ac780d8360ab41bd782241d95ddf56792c25f359a1476c6a39299934bb4cb410&" />
+<img width="256" heigth="352" align="left" src="https://cdn.discordapp.com/attachments/1220457040770498591/1220463164588818512/1.png?ex=660f07e5&is=65fc92e5&hm=d5620c07c5c309340c21809dff9d78df705986893c2b164386eccd1e0c13e8b8&" />
+<img width="288" heigth="352" align="center" src="https://cdn.discordapp.com/attachments/1220457040770498591/1220463319111041146/2.png?ex=660f080a&is=65fc930a&hm=4f3d06054b742cb02c352750b6f8a62a93d10f27b7489e51995ff6e12868b34e&" />
