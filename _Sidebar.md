@@ -19,7 +19,8 @@
 **Contribution**
   * [Adding new blocks](Adding-new-blocks)
   * [Localization](Localization)
-<br />
+
+---
 
 <div>
   <!-- <img align="right" height="48" width="48" src="https://raw.githubusercontent.com/Seface-Blocks/more-blocks-mod/main/.github/assets/icon_64.gif" title="More Blocks Icon"> -->
