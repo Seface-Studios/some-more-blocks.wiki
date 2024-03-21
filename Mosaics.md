@@ -86,7 +86,7 @@ Flammable and Catches fire from lava do not apply to **Crimson** and **Warped** 
 
 #### Crafting
 
-<table align="center">
+<table align="right">
   <td><img width="318" heigth="184" src="https://cdn.discordapp.com/attachments/944781849513852949/1220392741091934229/test.png?ex=660ec64f&is=65fc514f&hm=9f69bb1fd1e68295a2dd89248a24627c9bfb2a06d01c864dc27a01f46ff0ed37&" /></td>
 </table>
 
