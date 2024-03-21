@@ -14,7 +14,7 @@
         <table align="center">
           <tbody>
             <tr>
-              <td>Stackable‎‎‎‎‎‎‎‎ㅤ‎‎‎‎‎‎‎‎ㅤ‎‎‎‎‎‎‎‎ㅤ‎‎‎‎‎‎‎‎ㅤ‎‎‎‎‎‎‎‎ㅤㅤ‎‎‎‎‎‎‎‎ㅤ‎‎‎‎‎‎‎‎ㅤ‎‎‎‎‎‎‎‎ㅤ‎‎‎‎‎‎‎‎ㅤ‎‎‎‎‎‎‎‎</td>
+              <td>Stackable‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎</td>
               <td>‎‎Yes (64)</td>
             </tr>
             <tr>
@@ -47,7 +47,7 @@
             </tr>
           </tbody>
         </table>
-        <p text-align="justify">Flammable and Catches fire from lava do not <br />apply to Crimson and Warped variations.</p>
+        <p text-align="justify"></p>
       </td>
     </tr>
 </table>
@@ -58,3 +58,5 @@ With the arrival of the <a href="https://minecraft.wiki/w/Bamboo_Mosaic">Bamboo 
 Now with the planks slabs you can combine 2 of them to create the Mosaic variation.
 
 The Mosaic Planks can be broken with any <a target="__blank" href="https://minecraft.wiki/w/Tool">tool</a>, but an <a target="__blank" href="https://minecraft.wiki/w/Tool">axe</a> is the quickest.
+
+Flammable and Catches fire from lava do not apply to Crimson and Warped variations.
