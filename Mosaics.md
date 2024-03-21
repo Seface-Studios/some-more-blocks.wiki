@@ -98,7 +98,7 @@ Flammable and Catches fire from lava do not apply to **Crimson** and **Warped** 
     </tr>
   </tbody>
 </table>
-<table align="right">
+<table align="left">
   <tbody>
     <tr>
       <td><img width="24" heigth="24" src="https://minecraft-api.vercel.app/images/blocks/air.png" /></td>
