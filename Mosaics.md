@@ -39,7 +39,7 @@
         <table align="center">
           <tbody>
             <tr>
-              <td>Stackable‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎ㅤㅤㅤㅤㅤㅤㅤ</td>
+              <td>Stackable‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎ㅤㅤㅤㅤㅤㅤㅤㅤ</td>
               <td>‎‎Yes (64)</td>
             </tr>
             <tr>
