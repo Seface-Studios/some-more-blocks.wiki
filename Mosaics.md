@@ -89,5 +89,4 @@ The Mosaic Planks can be broken with any <a target="__blank" href="https://minec
 #### Crafting
 You can use the new Mosaic blocks to craft Slabs and Stairs with the same generic craft shapes.
 
-<img width="256" heigth="352" align="left" src="https://cdn.discordapp.com/attachments/1220457040770498591/1220463164588818512/1.png?ex=660f07e5&is=65fc92e5&hm=d5620c07c5c309340c21809dff9d78df705986893c2b164386eccd1e0c13e8b8&" />
-<img width="288" heigth="352" align="center" src="https://cdn.discordapp.com/attachments/1220457040770498591/1220463759651508284/2.png?ex=660f0873&is=65fc9373&hm=5c815716bc52f72904129504c8680ed47bed72eb0bad708f5526bdfa3093d97e&" />
+<img align="center" src="https://cdn.discordapp.com/attachments/1220457040770498591/1220768540127268984/testing.gif?ex=6610244c&is=65fdaf4c&hm=5b36eb8fb77e6be66dc1a2ee46901cb090a9877db9030d01d975548e3a851207&" />
