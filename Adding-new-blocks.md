@@ -3,14 +3,12 @@
     <tr>
       <th></th>
       <th>Type</th>
-      <th>Description</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>Name</td>
       <td>string</td>
-      <td>The block name</td>
     </tr>
     <tr>
       <td>options</td>
@@ -55,7 +53,6 @@
           </tbody>
         </table>
       </td>
-      <td>The main configuration for the new block.</td>
     </tr>
   </tbody>
 </table>
