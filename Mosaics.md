@@ -83,7 +83,8 @@ Now with the planks slabs you can combine 2 of them to create the Mosaic variati
 
 The Mosaic Planks can be broken with any <a target="__blank" href="https://minecraft.wiki/w/Tool">tool</a>, but an <a target="__blank" href="https://minecraft.wiki/w/Tool">axe</a> is the quickest.
 
-Flammable and Catches fire from lava do not apply to **Crimson** and **Warped** variations.
+> [!NOTE]
+> Flammable and Catches fire from lava do not apply to **Crimson** and **Warped** variations.
 
 #### Crafting
 You can use the new Mosaic blocks to craft Slabs and Stairs with the same generic craft shapes.
