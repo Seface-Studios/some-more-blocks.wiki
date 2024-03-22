@@ -1,4 +1,5 @@
-<table align="right">
+
+<table style="margin-left: 30px;" align="right">
   <tbody>
     <tr>
       <td align="center">
@@ -77,7 +78,7 @@
       </td>
     </tr>
 </table>
-
+<dl><dd>
 With the arrival of the <a href="https://minecraft.wiki/w/Bamboo_Mosaic">Bamboo Mosaic</a> in Trails & Tales update, new variations of our beloved old planks have been developed.
 Now with the planks slabs you can combine 2 of them to create the Mosaic variation.
 
