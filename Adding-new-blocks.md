@@ -1,14 +1,8 @@
 <table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Type</th>
-    </tr>
-  </thead>
   <tbody>
     <tr>
-      <td>Name</td>
-      <td>string</td>
+      <td>name</td>
+      <td>string - The block name. Is used to auto-generate the block id too.</td>
     </tr>
     <tr>
       <td>options</td>
@@ -33,22 +27,22 @@
             <tr>
               <td>cracklableWith</td>
               <td>string</td>
-              <td>The parent block id to be transformed into cracked version with Cracking Tool.</td>
+              <td>The parent block id to be transformed into cracked version</td>
             </tr>
             <tr>
               <td>smeltingWith</td>
               <td>string</td>
-              <td>The parent block id to be melted into the new block.</td>
+              <td>The parent block id to be melted into the new block</td>
             </tr>
             <tr>
               <td>stoneCuttingWith</td>
               <td>string</td>
-              <td>The parent block id to be used on Stonecutter to create the new block.</td>
+              <td>The parent block id to be used on Stonecutter to create the new block</td>
             </tr>
             <tr>
               <td>craftingWith</td>
               <td>string</td>
-              <td>The parent block id to be used on Crafting Table to craft the new block.</td>
+              <td>The parent block id to be used on Crafting Table to craft the new block</td>
             </tr>
           </tbody>
         </table>
