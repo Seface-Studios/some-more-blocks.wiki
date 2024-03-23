@@ -49,13 +49,12 @@
   * ![Mossy Soul Sandstone Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/mossy_soul_sandstone_bricks.png) [Mossy Soul Sandstone Bricks](Mossy-Soul-Sandstone-Bricks)
 * ![Terracotta Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/terracotta_bricks.png) [Terracotta Bricks](Terracotta-Bricks)
 * ![Tuff Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/tuff_bricks.png) [Tuff Bricks](Tuff-Bricks) `<1.21`
-  * ![Cracked Tuff Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_tuff_bricks.png) [Cracked Tuff Bricks](Cracked-Tuff-Bricks)
-  * ![Mossy Tuff Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/mossy_tuff_bricks.png) [Mossy Tuff Bricks](Mossy-Tuff-Bricks)
+  * ![Cracked Tuff Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/.wiki/cracked_tuff_bricks.png) [Cracked Tuff Bricks](Cracked-Tuff-Bricks)
+  * ![Mossy Tuff Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/.wiki/mossy_tuff_bricks.png) [Mossy Tuff Bricks](Mossy-Tuff-Bricks)
 
 # New Variations
 * ![Cracked Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_bricks.png) [Cracked Bricks](Cracked-Bricks)
 * ![Mossy Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/mossy_bricks.png) [Cracked Mud Bricks](Mossy-Bricks)
-
 * ![Cracked Mud Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_mud_bricks.png) [Cracked Mud Bricks](Cracked-Mud-Bricks)
 * ![Mossy Mud Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/mossy_mud_bricks.png) [Mossy Mud Bricks](Mossy-Mud-Bricks)
 * ![Cracked Prismarine Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_prismarine_bricks.png) [Cracked Prismarine Bricks](Cracked-Prismarine-Bricks)
