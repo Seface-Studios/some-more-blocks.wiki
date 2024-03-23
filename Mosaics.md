@@ -40,7 +40,7 @@
         <table align="center">
           <tbody>
             <tr>
-              <td>Renewableㅤㅤㅤㅤㅤㅤㅤㅤ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎</td>
+              <td>Renewableㅤㅤㅤㅤㅤㅤㅤ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎</td>
               <td>‎‎Yes</td>
             </tr>
             <tr>
