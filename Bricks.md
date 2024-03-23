@@ -48,12 +48,26 @@
   * ![Cracked Soul Sandstone Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_soul_sandstone_bricks.png) [Cracked Soul Sandstone Bricks](Cracked-Soul-Sandstone-Bricks)
   * ![Mossy Soul Sandstone Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/mossy_soul_sandstone_bricks.png) [Mossy Soul Sandstone Bricks](Mossy-Soul-Sandstone-Bricks)
 * ![Terracotta Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/terracotta_bricks.png) [Terracotta Bricks](Terracotta-Bricks)
-* ![Tuff Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/tuff_bricks.png) [Tuff Bricks](Tuff-Bricks)
+* ![Tuff Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/tuff_bricks.png) [Tuff Bricks](Tuff-Bricks) `<1.21`
   * ![Cracked Tuff Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_tuff_bricks.png) [Cracked Tuff Bricks](Cracked-Tuff-Bricks)
   * ![Mossy Tuff Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/mossy_tuff_bricks.png) [Mossy Tuff Bricks](Mossy-Tuff-Bricks)
 
+# New Variations
+* ![Cracked Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_bricks.png) [Cracked Bricks](Cracked-Bricks)
+* ![Mossy Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/mossy_bricks.png) [Cracked Mud Bricks](Mossy-Bricks)
 
-# New Variations of existent bricks
+* ![Cracked Mud Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_mud_bricks.png) [Cracked Mud Bricks](Cracked-Mud-Bricks)
+* ![Mossy Mud Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/mossy_mud_bricks.png) [Mossy Mud Bricks](Mossy-Mud-Bricks)
+* ![Cracked Prismarine Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_prismarine_bricks.png) [Cracked Prismarine Bricks](Cracked-Prismarine-Bricks)
+* ![Mossy Prismarine Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/mossy_prismarine_bricks.png) [Mossy Prismarine Bricks](Mossy-Prismarine-Bricks)
+* ![Cracked Red Nether Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_red_nether_bricks.png) [Cracked Red Nether Bricks](Cracked-Red-Nether-Bricks)
+* ![Corrupted Polished Blackstone Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/corrupted_polished_blackstone_bricks.png) [Corrupted Polished Blackstone Bricks](Corrupted-Polished-Blackstone-Bricks)
+* ![Cracked Purpur Block](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_purpur_block.png) [Cracked Purpur Block](Cracked-Purpur-Block)
+* ![Mossy Purpur Block](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/mossy_purpur_block.png) [Mossy Purpur Block](Mossy-Purpur-Block)
+* ![Cracked End Stone Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_end_stone_bricks.png) [Cracked End Stone Bricks](Cracked-End-Stone-Bricks)
+* ![Mossy End Stone Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/mossy_end_stone_bricks.png) [Mossy End Stone Bricks](Mossy-End-Stone-Bricks)
+* ![Cracked Quartz Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_quartz_bricks.png) [Cracked Quartz Bricks](Cracked-Quartz-Bricks)
+* ![Mossy Quartz Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/mossy_quartz_bricks.png) [Mossy Quartz Bricks](Mossy-Quartz-Bricks)
 
 > [!NOTE]
 > Any cracked bricks can be obtained by using the Cracking Tool. Just right-click on normal bricks to crack them.
