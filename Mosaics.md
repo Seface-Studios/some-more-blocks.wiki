@@ -40,6 +40,10 @@
         <table align="center">
           <tbody>
             <tr>
+              <td>Renewableㅤㅤㅤㅤㅤㅤㅤㅤ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎</td>
+              <td>‎‎Yes</td>
+            </tr>
+            <tr>
               <td>Stackableㅤㅤㅤㅤㅤㅤㅤㅤ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎</td>
               <td>‎‎Yes, 64</td>
             </tr>
