@@ -44,7 +44,7 @@
               <td>‎‎Yes</td>
             </tr>
             <tr>
-              <td>Stackableㅤㅤㅤㅤㅤㅤㅤㅤ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎</td>
+              <td>Stackable‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎</td>
               <td>‎‎Yes, 64</td>
             </tr>
             <tr>
