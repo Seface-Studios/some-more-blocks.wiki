@@ -66,3 +66,5 @@ You can combine 4 Block of Amethyst to craft the Amethyst Bricks.
 <img align="center" src="https://cdn.discordapp.com/attachments/1220457040770498591/1221158294345879592/amethyst_bricks.png?ex=66118f49&is=65ff1a49&hm=da9af8eb01731a19eb983c1f4d98b14b343bf02acd3334d056741fcee15d1867&" />
 
 When using a Cracking Tool on it, it will consume 1 point of the item's durability and transform the block into its cracked version.
+
+You can also get the cracked version by smelting it in a furnace.
