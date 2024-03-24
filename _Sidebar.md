@@ -4,8 +4,11 @@
     * [Mosaics](Mosaics) ⁺¹⁰
     * [Bricks](Bricks) ⁺⁸⁹
     * [Tiles](Tiles) ⁺⁶⁹
+    * [Polished](Polished) ⁺¹⁰
+    * [Smooth](Smooth) ⁺¹²
     * [Pillars](Pillars) ⁺²⁸
     * [Chiseled](Chiseled) ⁺¹²
+    * [Others](Others) ⁺²⁴
   * [More Colored Blocks](More-Colored-Blocks)
     * [Tiled Glass](Tiled-Glass) ⁺¹⁸
     * [Shingles](Shingles) ⁺¹⁷
