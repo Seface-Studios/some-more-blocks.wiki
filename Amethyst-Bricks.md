@@ -60,7 +60,7 @@
 
 The Amethyst Bricks can be broken with any <a target="__blank" href="https://minecraft.wiki/w/Pickaxe">pickaxe</a>, When mined using any other tool, it drops nothing.
 
-#### Crafting
+### Crafting
 You can combine 4 [Block of Amethyst](https://minecraft.wiki/w/Block_of_Amethyst) to craft the Amethyst Bricks.
 
 <img align="center" src="https://cdn.discordapp.com/attachments/1220457040770498591/1221158294345879592/amethyst_bricks.png?ex=66118f49&is=65ff1a49&hm=da9af8eb01731a19eb983c1f4d98b14b343bf02acd3334d056741fcee15d1867&" />
