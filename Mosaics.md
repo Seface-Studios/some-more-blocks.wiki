@@ -90,7 +90,7 @@ The Mosaic Planks can be broken with any <a target="__blank" href="https://minec
 > [!NOTE]
 > Flammable and Catches fire from lava do not apply to **Crimson** and **Warped** variations.
 
-#### Crafting
+### Crafting
 You can use the new Mosaic blocks to craft Slabs and Stairs with the same generic craft shapes.
 
 <img align="center" src="https://cdn.discordapp.com/attachments/1220457040770498591/1220768540127268984/testing.gif?ex=6610244c&is=65fdaf4c&hm=5b36eb8fb77e6be66dc1a2ee46901cb090a9877db9030d01d975548e3a851207&" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
