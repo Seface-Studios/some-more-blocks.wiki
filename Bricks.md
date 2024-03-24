@@ -1,6 +1,6 @@
 # New Bricks
 * ![Amethyst Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/amethyst_bricks.png) [Amethyst Bricks](Amethyst-Bricks)
-  * ![Cracked Amethyst Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_amethyst_bricks.png) [Cracked Amethyst Bricks](Cracked-Amethyst-Bricks)
+  * ![Cracked Amethyst Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_amethyst_bricks.png) [Cracked Amethyst Bricks](Amethyst-Bricks#cracked-variant)
 * ![Andesite Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/andesite_bricks.png) [Andesite Bricks](Andesite-Bricks)
   * ![Cracked Andesite Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/cracked_andesite_bricks.png) [Cracked Andesite Bricks](Cracked-Andesite-Bricks)
   * ![Mossy Andesite Bricks](https://github.com/Seface-Studios/more-blocks-mod/blob/main/common/src/main/resources/assets/moreblocks/textures/block/mossy_andesite_bricks.png) [Mossy Andesite Bricks](Cracked-Andesite-Bricks)
