@@ -19,4 +19,5 @@
 **Contribution**
   * [Adding new blocks](Adding-new-blocks)
   * [Localization](Localization)
+  * [Wiki](Wiki)
 <br />
