@@ -68,5 +68,4 @@ You can combine 4 [Block of Amethyst](https://minecraft.wiki/w/Block_of_Amethyst
 ### Cracked Variant
 When using a Cracking Tool on it, it will consume 1 point of the item's durability and transform the block into its cracked version. You can also get the cracked version by smelting it in a furnace.
 
-![Smelting](https://github.com/Seface-Studios/more-blocks-mod/assets/9276455/b9bf595a-082f-4700-81c9-8e9e268c93be)
-
+![cracked_amethyst](https://github.com/Seface-Studios/more-blocks-mod/assets/9276455/0f7f7cf0-f5f0-4a3f-9227-ca3c1bb5a859)
