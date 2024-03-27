@@ -2,6 +2,8 @@
 
   * [More Building Blocks](More-Building-Blocks)
     * [Mosaics](Mosaics) ⁺¹⁰
+    * [Carved Log/Stem](Carved-Log-Stem) ⁺¹⁰
+    * [Carved Wood/Hyphae](Carved-Wood-Hyphae) ⁺¹⁰
     * [Bricks](Bricks) ⁺⁸⁹
     * [Tiles](Tiles) ⁺⁶⁹
     * [Polished](Polished) ⁺¹⁰
