@@ -3,7 +3,7 @@
     <tr>
       <td align="center">
       <br />
-        <img height="128" width="128" title="Mosaics" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_log.gif">
+        <img height="128" width="128" title="Carved Log/Stem" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_log.gif">
       <br />
       <br />
       </td>
@@ -16,18 +16,18 @@
         <table align="center">
           <tbody>
             <tr>
-              <td><img title="Oak Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_oak_log.png" /></td>
-              <td><img title="Spruce Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_spruce_log.png" /></td>
-              <td><img title="Birch Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_birch_log.png" /></td>
-              <td><img title="Jungle Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_jungle_log.png" /></td>
-              <td><img title="Acacia Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_acacia_log.png" /></td>
+              <td><img title="Carved Oak Log" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_oak_log.png" /></td>
+              <td><img title="Carved Spruce Log" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_spruce_log.png" /></td>
+              <td><img title="Carved Birch Log" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_birch_log.png" /></td>
+              <td><img title="Carved Jungle Log" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_jungle_log.png" /></td>
+              <td><img title="Carved Acacia Log" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_acacia_log.png" /></td>
             </tr>
             <tr>
-              <td><img title="Dark Oak Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_dark_oak_log.png" /></td>
-              <td><img title="Mangrove Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_mangrove_log.png" /></td>
-              <td><img title="Cherry Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_cherry_log.png" /></td>
-              <td><img title="Crimson Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_crimson_stem.png" /></td>
-              <td><img title="Warped Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_warped_stem.png" /></td>
+              <td><img title="Carved Dark Oak Log" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_dark_oak_log.png" /></td>
+              <td><img title="Carved Mangrove Log" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_mangrove_log.png" /></td>
+              <td><img title="Carved Cherry Log" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_cherry_log.png" /></td>
+              <td><img title="Carved Crimson Stem" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_crimson_stem.png" /></td>
+              <td><img title="Carved Warped Stem" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/CarvedLogStem/carved_warped_stem.png" /></td>
             </tr>
           </tbody>
         </table>
