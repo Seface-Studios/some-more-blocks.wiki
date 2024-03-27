@@ -19,7 +19,7 @@
     * [Terracotta Variations](Terracotta-Variations) ⁺³⁴
     * [Concrete Variations](Concrete-Variations) ⁺³²
   * [More Natural Blocks](More-Natural-Blocks) ⁺¹⁶
-
+---
 **Contribution**
   * [Adding new blocks](Adding-new-blocks)
   * [Localization](Localization)
