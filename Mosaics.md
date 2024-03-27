@@ -3,7 +3,7 @@
     <tr>
       <td align="center">
       <br />
-        <img height="128" width="128" title="Mosaics" src="https://cdn.discordapp.com/attachments/944781849513852949/1220419360133480538/mosaic.gif?ex=660edf19&is=65fc6a19&hm=fd84139b7ccdb9eb14f8c9ed7b3f1e873da947d101b60a4b1d4c741b561d745e&">
+        <img height="128" width="128" title="Mosaics" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/Mosaic/mosaic.gif">
       <br />
       <br />
       </td>
@@ -16,18 +16,18 @@
         <table align="center">
           <tbody>
             <tr>
-              <td><img title="Oak Mosaic" width="32" heigth="32" src="https://cdn.discordapp.com/attachments/944781849513852949/1220435372178276422/mosaic1.png?ex=660eee03&is=65fc7903&hm=538f735fc017a5025f8b28bd2f6be13d92bf53ab5ded4f65d3f5cbb5c9fe0825&" /></td>
-              <td><img title="Spruce Mosaic" width="32" heigth="32" src="https://cdn.discordapp.com/attachments/944781849513852949/1220435372459163709/mosaic2.png?ex=660eee03&is=65fc7903&hm=95b0a31be2a47942cc35dc7321476837ac30d8b96a39db2379ccc3384a1f6b8b&" /></td>
-              <td><img title="Birch Mosaic" width="32" heigth="32" src="https://cdn.discordapp.com/attachments/944781849513852949/1220435372824330270/mosaic3.png?ex=660eee03&is=65fc7903&hm=6ea51ac8794ab3a5879576f2402f76fc33e374e336b8e1660ecb27761f60c883&" /></td>
-              <td><img title="Jungle Mosaic" width="32" heigth="32" src="https://cdn.discordapp.com/attachments/944781849513852949/1220435373092634714/mosaic4.png?ex=660eee03&is=65fc7903&hm=672e2b9532e93b32a2beb63fdd93861b7c45ecb92cf3dffd6b517f998e964ddd&" /></td>
-              <td><img title="Acacia Mosaic" width="32" heigth="32" src="https://cdn.discordapp.com/attachments/944781849513852949/1220435373524779048/mosaic5.png?ex=660eee03&is=65fc7903&hm=3119c8e232d3eab3b89e0154eb472f06af236676678d185f590c1113ef99543c&" /></td>
+              <td><img title="Oak Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/Mosaic/oak_mosaic.png" /></td>
+              <td><img title="Spruce Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/Mosaic/spruce_mosaic.png" /></td>
+              <td><img title="Birch Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/Mosaic/birch_mosaic.png" /></td>
+              <td><img title="Jungle Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/Mosaic/jungle_mosaic.png" /></td>
+              <td><img title="Acacia Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/Mosaic/acacia_mosaic.png" /></td>
             </tr>
             <tr>
-              <td><img title="Dark Oak Mosaic" width="32" heigth="32" src="https://cdn.discordapp.com/attachments/944781849513852949/1220435373956530176/mosaic6.png?ex=660eee03&is=65fc7903&hm=b763574e877de00459c83a6f737f38e5ab3a223b8e354f470458e0fe54f37fba&" /></td>
-              <td><img title="Mangrove Mosaic" width="32" heigth="32" src="https://cdn.discordapp.com/attachments/944781849513852949/1220435371121442816/mosaic7.png?ex=660eee03&is=65fc7903&hm=9101fdfcc0ee8ed0f6f5596396c7eba491d67c892b45550690382a8d7d4d18c6&" /></td>
-              <td><img title="Cherry Mosaic" width="32" heigth="32" src="https://cdn.discordapp.com/attachments/944781849513852949/1220435371368775680/mosaic8.png?ex=660eee03&is=65fc7903&hm=f5eedc630047eb883fc2f0551815a8e4bb1e1f6e30c667c9a5383225b4365ceb&" /></td>
-              <td><img title="Crimson Mosaic" width="32" heigth="32" src="https://cdn.discordapp.com/attachments/944781849513852949/1220435371641274398/mosaic9.png?ex=660eee03&is=65fc7903&hm=d7fb22bd551743d903d4bdc913ff8f1d0bda01cb92983d84fe2496d187233011&" /></td>
-              <td><img title="Warped Mosaic" width="32" heigth="32" src="https://cdn.discordapp.com/attachments/944781849513852949/1220435371905777664/mosaic10.png?ex=660eee03&is=65fc7903&hm=848b528bd659a08ae753fce9db144ddcdefdc59d98d602a7c3d5a45505843d06&" /></td>
+              <td><img title="Dark Oak Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/Mosaic/dark_oak_mosaic.png" /></td>
+              <td><img title="Mangrove Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/Mosaic/mangrove_mosaic.png" /></td>
+              <td><img title="Cherry Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/Mosaic/cherry_mosaic.png" /></td>
+              <td><img title="Crimson Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/Mosaic/crimson_mosaic.png" /></td>
+              <td><img title="Warped Mosaic" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/Mosaic/warped_mosaic.png" /></td>
             </tr>
           </tbody>
         </table>
