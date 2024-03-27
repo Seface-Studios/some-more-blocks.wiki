@@ -39,11 +39,7 @@
               <td><img title="Magenta Stained Tiled Glass" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/StainedTiledGlass/magenta_stained_tiled_glass.png" /></td>
             </tr>
             <tr>
-              <td></td>
-              <td></td>
               <td><img title="Pink Stained Tiled Glass" width="32" heigth="32" src="https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/wiki/StainedTiledGlass/pink_stained_tiled_glass.png" /></td>
-              <td></td>
-              <td></td>
             </tr>
           </tbody>
         </table>
