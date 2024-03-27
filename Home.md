@@ -15,7 +15,7 @@ The mod adds over 500 new blocks such as bricks, tiles, mossy bricks, wood mosai
     - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/some-more-blocks)
     - [Modrinth](https://modrinth.com/mod/some-more-blocks)
 
-![Screenshot](https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/assets/banner.gif)
+![Screenshot](https://github.com/Seface-Studios/more-blocks-mod/blob/main/.github/assets/banner.png)
 See more In-Game screenshots [here](https://www.curseforge.com/minecraft/mc-mods/some-more-blocks/screenshots).
 
 ### Roadmap
