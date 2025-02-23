@@ -21,7 +21,5 @@
   * [More Natural Blocks](More-Natural-Blocks) ⁺¹⁶
 ---
 **Contribution**
-  * [Adding new blocks](Adding-new-blocks)
-  * [Localization](Localization)
-  * [Wiki](Wiki)
+  * [Localization](https://crowdin.com/project/minecraft-some-more-blocks)
 <br />
